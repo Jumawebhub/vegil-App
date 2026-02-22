@@ -1,0 +1,4 @@
+﻿C:\Users\E\Desktop\Veegil-Bank-Mobile-App-master\analysis.txt:11:  error - The method 'showSnackBar' isn't defined for the type 'ScaffoldState' - lib\auth\login.dart:37:12 - undefined_method
+C:\Users\E\Desktop\Veegil-Bank-Mobile-App-master\analysis.txt:21:  error - The method 'FlatButton' isn't defined for the type '_LoginScreenState' - lib\auth\login.dart:220:27 - undefined_method
+C:\Users\E\Desktop\Veegil-Bank-Mobile-App-master\analysis.txt:104:  error - The method 'showSnackBar' isn't defined for the type 'ScaffoldState' - lib\auth\reset_password.dart:107:46 - undefined_method
+C:\Users\E\Desktop\Veegil-Bank-Mobile-App-master\analysis.txt:109:  error - The method 'FlatButton' isn't defined for the type '_SignupState' - lib\auth\sign_up.dart:34:21 - undefined_method
